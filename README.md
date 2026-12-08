@@ -3,10 +3,10 @@
 name: AMIT THAKUR
 located_in: [Chandigarh, India 🇮🇳]
 education: ["Bachelor's in Computer Applications"]
-fields_of_interests: [Artificial Intelligence, Machine Learning, Deep Learning...]
+fields_of_interests: [AI & ML]
 currently_learning: [PYTHON]
 will_learn: [React.js, Node.js]
-hobbies: [Travelling, DJ, Farming, Photography]
+hobbies: [Poker, Snooker, Golf, Farming, Photography]
 in_future: ["Banker"--> "Politician/Lawyer"--> "Entrepreneur/Businessman"]
 ``` 
 
