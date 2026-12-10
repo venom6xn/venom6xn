@@ -19,9 +19,9 @@ in_future: [i guess we'll never know]
 rooted *in* fields, compiling dreams *in* silicon<br>
 logic *by* day, rhythm *by* night <br>
 offline *by* choice, versioning memories beyond the grid :)<br><br>
-*while* **location** **!=** "**Silicon Valley**": **vinyl.vibes**(*retro*) and **brain.train(AI_ML)** <br><br>
+*while* **location** **!=** "**Silicon Valley**": **vinyl.vibes**(*retro*) and **brain.train(AI_ML)**<br>
+*if you are dreaming, make sure you dream big -* **KA** 
 
- 
 <!--- Adding Tech Stack open Section -->
 
 <b>🛠 Tech Stack/ Certifications</b><br><br>
