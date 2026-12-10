@@ -6,8 +6,8 @@ education: ["Bachelor's in Computer Applications"]
 fields_of_interests: [AI & ML]
 currently_learning: [PYTHON]
 will_learn: [React.js, Node.js]
-hobbies: [Poker, Snooker, Golf, Target Shooting, Farming, Cooking, DJing, Reading]
-in_future: [Coding--> Leading--> Serving--> Cultivating]
+hobbies: [Poker, Snooker, Golf, Target Shooting]
+in_future: [i guess we'll never know]
 ``` 
 
 <h4 align="center">a tech savvy programmer from INDIA 🇮🇳 </h4>
