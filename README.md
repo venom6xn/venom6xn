@@ -5,7 +5,7 @@ hail_from: [Chandigarh, India 🇮🇳]
 education: ["Bachelor's in Computer Applications"]
 fields_of_interests: [AI & ML]
 currently_learning: [PYTHON]
-will_learn: [React.js, Node.js]
+will_learn: [React.js, Node.js, Rust]
 hobbies: [Hacking, Poker, Snooker, Golf, Target Shooting]
 in_future: [i guess we'll never know]
 ``` 
