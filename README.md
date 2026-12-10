@@ -6,7 +6,7 @@ education: ["Bachelor's in Computer Applications"]
 fields_of_interests: [AI & ML]
 currently_learning: [PYTHON]
 will_learn: [React.js, Node.js]
-hobbies: [Poker, Snooker, Golf, Target Shooting]
+hobbies: [Hacking, Poker, Snooker, Golf, Target Shooting]
 in_future: [i guess we'll never know]
 ``` 
 
